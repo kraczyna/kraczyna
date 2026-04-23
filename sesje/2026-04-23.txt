@@ -1,0 +1,17 @@
+SESJA: 2026-04-23
+Stan z poprzedniej sesji: brak (pierwsza sesja w nowym repozytorium pamięci)
+DO ZROBIENIA (przeniesione z CLAUDE.md): faktury, wydruk kart zleceń, raporty, modul_remanent.py (na nowy rok), instalacja Ubuntu na GABINECIe, migracja plików na F:\Dane
+
+---
+
+[20:12] UŻYTKOWNIK: czesc
+[20:12] ASYSTENT: Cześć! Jak mogę pomóc?
+
+[20:12] UŻYTKOWNIK: no wlasnie.... jak?
+[20:12] ASYSTENT: Mogę pomóc z zadaniami programistycznymi — przeglądanie kodu, naprawianie bugów, dodawanie funkcji, praca z GitHubem, i więcej.
+
+[20:12] UŻYTKOWNIK: pracuje z twoja wersja w konsoli na trzech kompach. wszedzie pamiec jest wspoldzielona. ale ty pewnie jej nie widzisz?
+[20:12] ASYSTENT: Sprawdziłem — pliki CLAUDE.md były puste. Pamięć działa przez te pliki.
+
+[20:13] UŻYTKOWNIK: [wklejona treść CLAUDE.md do wgrania]
+[20:13] ASYSTENT: Wgrałem CLAUDE.md i utworzyłem strukturę sesji w repozytorium kraczyna/kraczyna.
