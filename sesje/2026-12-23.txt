@@ -1,0 +1,12 @@
+SESJA: 2026-12-23
+Stan z poprzedniej sesji (2026-04-23): utworzono CLAUDE.md i strukturę sesji; w repozytorium nie ma kodu programu.
+
+---
+
+[21:58 UTC] UŻYTKOWNIK: Prosi o przejrzenie programu pod kątem długich list rozwijanych przy filtrach (lekarz, producent szkieł/soczewek). Chce pisać z klawiatury na polu, np. "P" ma od razu podświetlić pasującą pozycję.
+[21:58 UTC] ASYSTENT: Kodu programu nie ma w tym repozytorium, a do sesji nie jest podłączony żaden komputer. Przegląd niewykonany, potrzebny dostęp do kodu.
+
+DO ZROBIENIA NASTĘPNA SESJA
+- Uzyskać dostęp do kodu programu
+- Znaleźć wszystkie listy rozwijane i dodać wyszukiwanie z klawiatury (wspólny komponent, np. w utils.py)
+- Przeniesione: faktury, wydruk kart zleceń, raporty, modul_remanent.py, Ubuntu na GABINECIE, migracja plików na F:\Dane
