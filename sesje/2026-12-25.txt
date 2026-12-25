@@ -1,0 +1,13 @@
+SESJA: 2026-12-25
+Stan z poprzedniej sesji (2026-04-23): wgrano CLAUDE.md i utworzono strukturę sesji w repozytorium kraczyna/kraczyna.
+DO ZROBIENIA: faktury, wydruk kart zleceń, raporty, modul_remanent.py (na nowy rok), instalacja Ubuntu na GABINECIe, migracja plików na F:\Dane
+
+---
+
+[23:15] UŻYTKOWNIK: A masz połączenie z Home Assistantem w domu przez komputer sklep?
+[23:15] ASYSTENT: Nie. Sesja działa w chmurze, żaden komputer (w tym SKLEP) nie jest podłączony, lista udostępnionych folderów jest pusta. W notatkach nie ma adresu Home Assistanta.
+
+DO ZROBIENIA NASTĘPNA SESJA
+- Podłączyć SKLEP przez Remote Control (jeśli potrzebny dostęp do Home Assistanta)
+- Ustalić adres i maszynę, na której działa Home Assistant
+- Punkty z listy DO ZROBIENIA powyżej
