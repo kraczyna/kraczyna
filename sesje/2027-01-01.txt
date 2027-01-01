@@ -1,0 +1,10 @@
+SESJA: 2027-01-01
+Stan z poprzedniej sesji (2026-04-23): wgrano CLAUDE.md i utworzono strukturę sesji w repozytorium.
+DO ZROBIENIA: faktury, wydruk kart zleceń, raporty, modul_remanent.py (na nowy rok), instalacja Ubuntu na GABINECIe, migracja plików na F:\Dane
+
+---
+
+[12:15 UTC] UŻYTKOWNIK: Czy basen w dobrym mieście honoruje kartę multisport?
+[12:20 UTC] ASYSTENT: Prawdopodobnie tak – katalog basenów podaje Multisport dla pływalni „Na Fali” (Garnizonowa 18), ale bez potwierdzenia na stronie OSiR. Zalecony telefon: 89 615 13 03.
+
+DO ZROBIENIA NASTĘPNA SESJA: bez zmian (lista wyżej)
